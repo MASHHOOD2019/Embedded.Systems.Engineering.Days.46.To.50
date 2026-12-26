@@ -1,0 +1,1 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="68"><rect width="100%" height="100%" rx="8" fill="#0d1117"/><text x="16" y="40" font-family="monospace" font-size="13" fill="#e6edf3">framed-uart: all tests passed (crc=0x29B1, roundtrip, garbage resync, crc reject+recover, oversize refuse, empty payload, back-to-back, frames_ok=7 crc_errors=1 resyncs=4)</text></svg>
